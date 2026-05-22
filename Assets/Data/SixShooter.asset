@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2dc78378a1989c0459837369fe1361b5, type: 3}
+  m_Name: SixShooter
+  m_EditorClassIdentifier: 
+  weaponName: Six-Shooter
+  fireRate: 3
+  damage: 15
+  bulletSpeed: 14
+  detectionRange: 8
+  spread: 3
+  projectileCount: 1
+  pierceCount: 0
+  weaponSprite: {fileID: 21300000, guid: ab635a91a43958340ba1710f289a0670, type: 3}
+  bulletPrefab: {fileID: 5713036029889246416, guid: 1038e1b204513794ea62da5ab1f77603, type: 3}
+  muzzleFlashPrefab: {fileID: 0}
+  fireSound: {fileID: 0}
+  volume: 0.8
+  screenShakeIntensity: 0.08
+  hitStopDuration: 0.04
+  hapticOnFire: 0
+  hapticOnHit: 1

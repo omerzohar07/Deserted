@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2dc78378a1989c0459837369fe1361b5, type: 3}
+  m_Name: Sniper
+  m_EditorClassIdentifier: 
+  weaponName: Sniper Rifle
+  fireRate: 0.8
+  damage: 50
+  bulletSpeed: 25
+  detectionRange: 12
+  spread: 0
+  projectileCount: 1
+  pierceCount: 2
+  weaponSprite: {fileID: 21300000, guid: aa30f3502086ea74da756161ce3445e4, type: 3}
+  bulletPrefab: {fileID: 5713036029889246416, guid: 1038e1b204513794ea62da5ab1f77603, type: 3}
+  muzzleFlashPrefab: {fileID: 0}
+  fireSound: {fileID: 0}
+  volume: 0.7
+  screenShakeIntensity: 0.06
+  hitStopDuration: 0.04
+  hapticOnFire: 0
+  hapticOnHit: 1
